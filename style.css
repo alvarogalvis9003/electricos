@@ -1,0 +1,44 @@
+
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('../img/Electricistas\ Palmira.jpg');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      padding: 120px 0;
+      text-align: center;
+    }
+    .service-icon {
+      font-size: 40px;
+      color: #ffc107;
+    }
+    footer {
+      background: #111;
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+    }
+   /*estilos whatsapp*/
+.float{
+	position:fixed;
+	width:60px;
+	height:60px;
+	bottom:500px;
+	right:10px;
+	background-color:#25d366;
+	color:#FFF;
+	border-radius:50px;
+	text-align:center;
+  font-size:30px;
+	box-shadow: 2px 2px 3px #999;
+  z-index:100;
+}
+.float:hover {
+	text-decoration: none;
+	color: #25d366;
+  background-color:#fff;
+}
+
+.my-float{
+	margin-top:16px;
+}
+  
